@@ -5,9 +5,9 @@
 ### Installing cURL
 Open a terminal window: CTRL+ALT+T.
 Type the following command and enter your password:
-$ sudo apt install curl
-To check, run the following command in your terminal/command line:
-$ curl -V
+$ sudo apt install curl <br/>
+To check, run the following command in your terminal/command line:<br/>
+$ curl -V <br/>
 Note: The "V" is capitalized.
 ### Installing Docker
 Docker provides great instructions on how to install it [here](https://docs.docker.com/install/linux/docker-ce/ubuntu/).
